@@ -214,3 +214,5 @@ console.log('5!:', solver.factorial(5));
 console.log('\n=== String Operations ===');
 console.log('Is "racecar" a palindrome?', solver.isPalindrome('racecar'));
 console.log('Reverse "hello":', solver.reverseString('hello'));
+
+console.log('Nice work')
