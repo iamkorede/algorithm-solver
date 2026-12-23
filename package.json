@@ -5,7 +5,8 @@
   "type": "module",
   "exports": "./app.ts",
   "scripts": {
-    "start": "node app.ts"
+    "start": "node app.ts",
+    "test": "node --test app.test.ts"
   },
   "engines": {
     "node": ">=22.18.0"
